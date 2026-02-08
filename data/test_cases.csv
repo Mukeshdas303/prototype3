@@ -1,0 +1,11 @@
+id,scenario
+1,"User enters name Mukesh, email mukesh@gmail.com, phone 9999999999, selects Dog, submits the form"
+2,"User enters name Rohan, email rohan@gmail.com, phone 8888888888, selects Cat, submits the form"
+3,"User enters name Anjali, email anjali@gmail.com, phone 7777777777, selects Tiger, submits the form"
+4,"User enters name Priya, email priya@gmail.com, phone 6666666666, selects Snake, submits the form"
+5,"User enters name Aman, email aman@gmail.com, phone 5555555555, selects Dog, submits the form"
+6,"User enters name Neha, email neha@gmail.com, phone 4444444444, selects Cat, submits the form"
+7,"User enters name Suresh, email suresh@gmail.com, phone 3333333333, selects Tiger, submits the form"
+8,"User enters name Kavita, email kavita@gmail.com, phone 2222222222, selects Snake, submits the form"
+9,"User enters name Rahul, email rahul@gmail.com, phone 1111111111, selects Dog, submits the form"
+10,"User enters name Pooja, email pooja@gmail.com, phone 0000000000, selects Cat, submits the form"

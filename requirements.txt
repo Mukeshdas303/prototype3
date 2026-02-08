@@ -1,0 +1,33 @@
+# --- FastAPI server ---
+fastapi
+uvicorn[standard]
+
+# --- LLM / HuggingFace ---
+transformers
+torch
+accelerate
+safetensors
+huggingface-hub
+
+# --- Data handling ---
+pandas
+numpy
+
+# --- Validation ---
+pydantic
+
+# --- Automation (later use, safe to install now) ---
+playwright
+
+# --- Utilities ---
+python-dotenv
+
+fastapi
+uvicorn
+transformers
+torch
+accelerate
+safetensors
+playwright
+pandas
+pyngrok
